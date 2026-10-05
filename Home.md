@@ -8,7 +8,7 @@ Several APE libraries (libap, lib9, libbsd, libv, libnet, libpthreads, ...) have
 # Utilities
 Since the main aim of the project is to let configure scripts run with minimal interuptions, we focus on _de facto_ standard utilities. This means that we have ported several utilities from GNU to Plan9: 
 - awk
-- bash
+- [[bash]]
 - bison
 - coreutils
 - diffutils
